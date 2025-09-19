@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+    char n[10];
+    int a;
+    
+    printf("name?");
+    scanf("%s",n);
+    
+    printf("age?");
+    scanf("%d",&a);
+    
+    printf("hi %s you are %d",n,a);
+    
+    return 0;
+}
