@@ -1,16 +1,16 @@
 #include <stdio.h>
 
 int main() {
-    char n[10];
-    int a;
+    char n[10];   // stores the name (max 9 characters + '\0')
+    int a;        // stores the age
     
-    printf("name?");
-    scanf("%s",n);
+    printf("Name? ");
+    scanf("%9s", n); // safer: limit input to 9 chars to prevent overflow
     
-    printf("age?");
-    scanf("%d",&a);
+    printf("Age? ");
+    scanf("%d", &a);
     
-    printf("hi %s you are %d",n,a);
+    printf("Hi %s, you are %d years old.\n", n, a);
     
     return 0;
 }
